@@ -16,9 +16,7 @@ import {
   Layers,
   Sparkles,
   Mail,
-  BriefcaseBusiness,
   Check,
-  Zap,
 } from "lucide-react";
 import "./App.css";
 
