@@ -59,7 +59,7 @@ const services = [
   {
     number: "06",
     icon: Layers,
-    title: "Landing Pages",
+    title: "Landing Page Development",
     description:
       "Focused, engaging landing pages built around your message and business goals.",
   },
@@ -239,24 +239,19 @@ const servicePricing = [
     title: "Landing Page Development",
     subtitle: "Focused pages for products and campaigns",
     plans: [
-      {
-        name: "Landing Page",
-        price: "Custom Quote",
-        features: [
-          "Custom landing page layout",
-          "Responsive design",
-          "Call-to-action sections",
-          "Contact or enquiry integration",
-        ],
-      },
-      {
-        name: "Landing Page UI Design",
-        price: "₹1,499",
-        features: [
-          "Single-page website UI layout design",
-        ],
-      },
+  {
+    name: "Landing Page",
+    price: "₹2,999",
+    features: [
+      "Single-page website",
+      "Hero section with business introduction",
+      "Products/services overview",
+      "About and contact sections",
+      "WhatsApp or call-to-action button",
+      "Mobile responsive layout",
     ],
+  },
+],
   },
 ];
 
@@ -481,85 +476,6 @@ function App() {
           </motion.div>
         </div>
       </section>
-       
-
-<AnimatePresence>
-  {selectedService && (
-    <motion.div
-      className="pricing-overlay"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      onClick={() => setSelectedService(null)}
-    >
-      <motion.div
-        className="pricing-modal"
-        initial={{ opacity: 0, y: 35, scale: 0.95 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        exit={{ opacity: 0, y: 25, scale: 0.95 }}
-        transition={{ duration: 0.3 }}
-        onClick={(e) => e.stopPropagation()}
-      >
-        <button
-          className="pricing-close"
-          onClick={() => setSelectedService(null)}
-          aria-label="Close pricing"
-        >
-          <X size={22} />
-        </button>
-
-        <span className="section-tag">THRYVANTA PRICING</span>
-        <h2>{selectedService.title}</h2>
-        <p>{selectedService.subtitle}</p>
-
-        <div className="pricing-plans">
-          {selectedService.plans.map((plan) => (
-            <div className="pricing-plan" key={plan.name}>
-              <h3>{plan.name}</h3>
-              <h2 className="pricing-amount">{plan.price}</h2>
-              <ul>
-                {plan.features.map((feature) => (
-                  <li key={feature}>
-                    <Check size={17} />
-                    <span>{feature}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-
-        {selectedService.addons && (
-          <div className="pricing-addons">
-            <h3>Additional Services</h3>
-            <ul>
-              {selectedService.addons.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
-        )}
-
-        {selectedService.note && (
-          <p className="pricing-note">{selectedService.note}</p>
-        )}
-
-        <a
-          className="button-primary pricing-enquire"
-          href={`https://wa.me/918489184898?text=${encodeURIComponent(
-            `Hi Thryvanta Technologies! I am interested in ${selectedService.title}. Please share more details.`
-          )}`}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Enquire on WhatsApp <ArrowUpRight size={18} />
-        </a>
-      </motion.div>
-    </motion.div>
-  )}
-</AnimatePresence>
-
-
       {/* SERVICES */}
       <section className="services section-padding" id="services">
         <motion.div
