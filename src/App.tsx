@@ -655,40 +655,13 @@ onKeyDown={(e) => {
           whileHover={{ y: -5 }}
         >
           <div className="project-preview">
-            <div className="browser-bar">
-              <div className="browser-dots"><i /><i /><i /></div>
-              <span>aahaafresh.com</span>
-              <span className="browser-lock">●</span>
-            </div>
-            <div className="store-preview">
-              <div className="store-nav">
   <img
-    src="/logo.png"
-    alt="Aahaa Fresh Homecare"
-    className="aahaa-project-logo"
+    src="/aahaa-fresh.png"
+    alt="Aahaa Fresh Homecare Website"
+    className="project-screenshot"
   />
-  <span>HOME　 PRODUCTS　 ABOUT</span>
+  <div className="preview-glow" />
 </div>
-              <div className="store-hero">
-                <div className="store-copy">
-                  <small>A FRESHER WAY TO CARE</small>
-                  <h3>Clean living.<br />Fresh beginnings.</h3>
-                  <span className="store-button">EXPLORE PRODUCTS</span>
-                </div>
-                <div className="product-art">
-                  <div className="product-bottle bottle-one"><span>FRESH</span></div>
-                  <div className="product-bottle bottle-two"><span>CARE</span></div>
-                  <div className="product-bottle bottle-three"><span>CLEAN</span></div>
-                  <div className="product-platform" />
-                </div>
-              </div>
-              <div className="store-bottom">
-                <span>EVERYDAY HOMECARE</span>
-                <span>QUALITY · CARE · FRESHNESS</span>
-              </div>
-            </div>
-            <div className="preview-glow" />
-          </div>
 
           <div className="project-info">
             <div className="project-meta">
